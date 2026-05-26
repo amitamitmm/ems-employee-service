@@ -1,0 +1,78 @@
+2026-05-22 13:44:06.912631+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLDataException: Value not permitted for column "('ARCHITECT', 'BUSINESS_ANALYST', 'CEO', 'CLOUD_ENGINEER', 'CTO', 'DEVOPS_ENGINEER', 'HR_EXECUTIVE', 'HR_MANAGER', 'INTERN', 'MANAGER', 'PRODUCT_MANAGER', 'PROJECT_MANAGER', 'QA_ENGINEER', 'SENIOR_QA_ENGINEER', 'SENIOR_SOFTWARE_ENGINEER', 'SOFTWARE_ENGINEER', 'TECH_LEAD')": "DEVELOPER"; SQL statement:
+INSERT INTO EMPLOYEE
+(FIRST_NAME, LAST_NAME, EMAIL, PHONE_NUMBER, USER_NAME, PASSWORD, DESIGNATION, EMPLOYMENT_TYPE)
+VALUES
+    ('Gaurav','Sharma','gaurav1@gmail.com','9876543210','gaurav1','pass123','DEVELOPER','FULL_TIME'),
+
+    ('Amit','Kumar','amit@gmail.com','9876543211','amit1','pass123','QA','CONTRACT'),
+
+    ('Rahul','Verma','rahul@gmail.com','9876543212','rahul1','pass123','DEVELOPER','PART_TIME'),
+
+    ('Neha','Singh','neha@gmail.com','9876543213','neha1','pass123','MANAGER','FULL_TIME'),
+
+    ('Riya','Sharma','riya@gmail.com','9876543214','riya1','pass123','HR','FULL_TIME'),
+
+    ('Rohit','Yadav','rohit@gmail.com','9876543215','rohit1','pass123','DEVELOPER','FULL_TIME'),
+
+    ('Ankit','Jain','ankit@gmail.com','9876543216','ankit1','pass123','QA','FULL_TIME'),
+
+    ('Priya','Gupta','priya@gmail.com','9876543217','priya1','pass123','MANAGER','FULL_TIME'),
+
+    ('Deepak','Sharma','deepak@gmail.com','9876543218','deepak1','pass123','DEVELOPER','CONTRACT'),
+
+    ('Sneha','Kumar','sneha@gmail.com','9876543219','sneha1','pass123','HR','FULL_TIME') [22030-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:518)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.value.ExtTypeInfoEnum.getValue(ExtTypeInfoEnum.java:175)
+	at org.h2.value.Value.convertToEnum(Value.java:2325)
+	at org.h2.value.Value.convertTo(Value.java:1205)
+	at org.h2.value.Value.convertForAssignTo(Value.java:1123)
+	at org.h2.table.Column.validateConvertUpdateSequence(Column.java:410)
+	at org.h2.table.Table.convertInsertRow(Table.java:948)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:167)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:77)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:139)
+	at org.h2.command.Command.executeUpdate(Command.java:306)
+	at org.h2.command.Command.executeUpdate(Command.java:250)
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:262)
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231)
+	at org.h2.server.web.WebApp.getResult(WebApp.java:1344)
+	at org.h2.server.web.WebApp.query(WebApp.java:1142)
+	at org.h2.server.web.WebApp.query(WebApp.java:1118)
+	at org.h2.server.web.WebApp.process(WebApp.java:244)
+	at org.h2.server.web.WebApp.processRequest(WebApp.java:176)
+	at org.h2.server.web.JakartaWebServlet.doGet(JakartaWebServlet.java:129)
+	at org.h2.server.web.JakartaWebServlet.doPost(JakartaWebServlet.java:166)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

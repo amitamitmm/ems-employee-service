@@ -1,0 +1,26 @@
+Enter kafka container
+=============================================
+docker exec -it kafka bash
+
+Create Kafka topic named employee-created
+=============================================
+/opt/kafka/bin/kafka-topics.sh \
+--create \
+--topic employee-created \
+--bootstrap-server localhost:9092 \
+--partitions 3 \
+--replication-factor 1
+
+
+Verify Topic
+==============================================
+/opt/kafka/bin/kafka-topics.sh \
+--list \
+--bootstrap-server localhost:9092
+
+Describe Topic
+==============================================
+/opt/kafka/bin/kafka-topics.sh \
+--describe \
+--topic employee-created \
+--bootstrap-server localhost:9092

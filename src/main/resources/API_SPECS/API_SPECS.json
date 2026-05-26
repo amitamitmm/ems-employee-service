@@ -1,0 +1,179 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "EMPLOYEE_SYSTEM",
+    "version": "1.0.0",
+    "description": ""
+  },
+  "servers": [
+    {
+      "url": ""
+    },
+    {
+      "url": "http://localhost:8080"
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Get Employee by ID",
+        "responses": {}
+      }
+    },
+    "/api/v1/employees/3": {
+      "put": {
+        "summary": "Update Employee",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "phoneNumber": {
+                    "type": "string",
+                    "format": "utc-millisec"
+                  },
+                  "userName": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "designation": {
+                    "type": "string"
+                  },
+                  "employmentType": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "id": 3,
+                "firstName": "Amit",
+                "lastName": "Choudhary",
+                "email": "amit@gmail.com",
+                "phoneNumber": "9876543211",
+                "userName": "amit1",
+                "password": "pass123",
+                "designation": "QA_ENGINEER",
+                "employmentType": "CONTRACT"
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Employee",
+        "responses": {}
+      }
+    },
+    "/api/v1/employees": {
+      "post": {
+        "summary": "ADD-EMPLOYEE",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "phoneNumber": {
+                    "type": "string",
+                    "format": "utc-millisec"
+                  },
+                  "userName": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "designation": {
+                    "type": "string"
+                  },
+                  "employmentType": {
+                    "type": "string"
+                  },
+                  "addresses": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "addressLine1": {
+                          "type": "string"
+                        },
+                        "addressLine2": {
+                          "type": "string"
+                        },
+                        "city": {
+                          "type": "string"
+                        },
+                        "state": {
+                          "type": "string"
+                        },
+                        "country": {
+                          "type": "string"
+                        },
+                        "postalCode": {
+                          "type": "string",
+                          "format": "color"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "id": 3,
+                "firstName": "Sushil",
+                "lastName": "Kumar",
+                "email": "shushil@gmail.com",
+                "phoneNumber": "9876501111",
+                "userName": "sushil123",
+                "password": "Test@1234",
+                "designation": "QA_ENGINEER",
+                "employmentType": "CONTRACT",
+                "addresses": [
+                  {
+                    "addressLine1": "Ekta Apartment",
+                    "addressLine2": "Block B1",
+                    "city": "Delhi",
+                    "state": "Delhi",
+                    "country": "India",
+                    "postalCode": "110042"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

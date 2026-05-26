@@ -1,0 +1,175 @@
+--EMPLOYEE
+
+INSERT INTO EMPLOYEE
+(FIRST_NAME,
+ LAST_NAME,
+ EMAIL,
+ PHONE_NUMBER,
+ USER_NAME,
+ PASSWORD,
+ DESIGNATION,
+ EMPLOYMENT_TYPE)
+VALUES
+
+    ('Gaurav','Sharma',
+     'gaurav1@gmail.com',
+     '9876543210',
+     'gaurav1',
+     'pass123',
+     'SOFTWARE_ENGINEER',
+     'FULL_TIME'),
+
+    ('Amit','Kumar',
+     'amit@gmail.com',
+     '9876543211',
+     'amit1',
+     'pass123',
+     'QA_ENGINEER',
+     'CONTRACT'),
+
+    ('Rahul','Verma',
+     'rahul@gmail.com',
+     '9876543212',
+     'rahul1',
+     'pass123',
+     'SOFTWARE_ENGINEER',
+     'PART_TIME'),
+
+    ('Neha','Singh',
+     'neha@gmail.com',
+     '9876543213',
+     'neha1',
+     'pass123',
+     'MANAGER',
+     'FULL_TIME'),
+
+    ('Riya','Sharma',
+     'riya@gmail.com',
+     '9876543214',
+     'riya1',
+     'pass123',
+     'HR_MANAGER',
+     'FULL_TIME'),
+
+    ('Rohit','Yadav',
+     'rohit@gmail.com',
+     '9876543215',
+     'rohit1',
+     'pass123',
+     'SENIOR_SOFTWARE_ENGINEER',
+     'FULL_TIME'),
+
+    ('Ankit','Jain',
+     'ankit@gmail.com',
+     '9876543216',
+     'ankit1',
+     'pass123',
+     'QA_ENGINEER',
+     'FULL_TIME'),
+
+    ('Priya','Gupta',
+     'priya@gmail.com',
+     '9876543217',
+     'priya1',
+     'pass123',
+     'PROJECT_MANAGER',
+     'FULL_TIME'),
+
+    ('Deepak','Sharma',
+     'deepak@gmail.com',
+     '9876543218',
+     'deepak1',
+     'pass123',
+     'DEVOPS_ENGINEER',
+     'CONTRACT'),
+
+    ('Sneha','Kumar',
+     'sneha@gmail.com',
+     '9876543219',
+     'sneha1',
+     'pass123',
+     'TECH_LEAD',
+     'FULL_TIME');
+
+
+--ADDRESS
+
+INSERT INTO ADDRESS
+(ADDRESS_LINE1,
+ ADDRESS_LINE2,
+ CITY,
+ STATE,
+ COUNTRY,
+ POSTAL_CODE,
+ EMPLOYEE_ID)
+VALUES
+
+    ('Sector 45','Near Cyber Hub',
+     'Gurgaon',
+     'Haryana',
+     'India',
+     '122003',
+     2),
+
+    ('MG Road','Block B',
+     'Delhi',
+     'Delhi',
+     'India',
+     '110001',
+     3),
+
+    ('Sector 62','Near Metro',
+     'Noida',
+     'Uttar Pradesh',
+     'India',
+     '201301',
+     4),
+
+    ('Koregaon Park','Building A',
+     'Pune',
+     'Maharashtra',
+     'India',
+     '411001',
+     5),
+
+    ('Vaishali Nagar','House 21',
+     'Jaipur',
+     'Rajasthan',
+     'India',
+     '302001',
+     6),
+
+    ('Sector 29','Block C',
+     'Gurgaon',
+     'Haryana',
+     'India',
+     '122002',
+     7),
+
+    ('Connaught Place','Tower 2',
+     'Delhi',
+     'Delhi',
+     'India',
+     '110002',
+     8),
+
+    ('Sector 18','Apartment 12',
+     'Noida',
+     'Uttar Pradesh',
+     'India',
+     '201302',
+     9),
+
+    ('Baner Road','Office Area',
+     'Pune',
+     'Maharashtra',
+     'India',
+     '411045',
+     10),
+
+    ('Golf Course Road','Tower A',
+     'Gurgaon',
+     'Haryana',
+     'India',
+     '122018',
+     11);
