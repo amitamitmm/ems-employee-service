@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.nagarro</groupId>
-    <artifactId>employee-managment-system</artifactId>
+    <artifactId>ems-employee-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>employee-managment-system</name>
-    <description>employee-managment-system</description>
+    <name>ems-employee-service</name>
+    <description>ems-employee-service</description>
     <url/>
     <licenses>
         <license/>
